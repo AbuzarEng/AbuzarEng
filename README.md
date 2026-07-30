@@ -1,8 +1,8 @@
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Abuzar%20Khan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20MERN%20Stack%20%7C%20Building%20Real%20Products&descAlignY=58&descAlign=50](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Abuzar%20Khan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20MERN%20Stack%20%7C%20Building%20Real%20Products&descAlignY=58&descAlign=50)" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Abuzar%20Khan&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20MERN%20Stack%20%Developer7C%20Building%20Real%20Products&descAlignY=58&descAlign=50](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Abuzar%20Khan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20MERN%20Stack%20%Developer7C%20Building%20Real%20Products&descAlignY=58&descAlign=50)" width="100%"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=80&lines=MERN+Stack+%7C+Next.Js+%7C+React.Js+%7C+Javascript;Building+scalable+products+from+idea+to+deployment.;)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=100&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=100&lines=MERN+Stack+Developer%7C+Next.Js+%7C+React.Js+Developer%7C+Javascript;Building+scalable+products+from+idea+to+deployment.;)](https://git.io/typing-svg)
 
 </div>
 
